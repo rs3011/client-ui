@@ -1,0 +1,482 @@
+BARIBABA — IMMERSIVE ONBOARDING EXPERIENCE
+DESIGN DIRECTION & INTERACTION PLAN
+Version: 1.0
+Scope: Visual design, interaction design, motion direction and reusable UI composition only.
+
+============================================================
+1. THE DESIGN PROBLEM TO SOLVE
+============================================================
+
+The current result is too generic: a two-column screen with an illustration on one side and a form on the other. Clicking Next mostly swaps the picture while the form remains the real experience. This feels like a static wizard with decorative images.
+
+That is NOT the target.
+
+The target is an immersive, scene-based onboarding journey. The imagery, typography, spatial composition, transitions and controls should work together. Choosing a path should feel like entering a different journey. Moving to the next step should feel like progressing through that journey—not replacing one form panel with another.
+
+Core design principle:
+THE VISUAL ENVIRONMENT IS PART OF THE INTERACTION, NOT A SIDEBAR DECORATION.
+
+The experience must:
+- Begin by inviting the user into one of three clear journeys:
+  1. Buyer / Tenant
+  2. Owner / Landlord
+  3. Builder / Developer
+- Give each journey its own visual identity and storytelling language.
+- Use real, layered property imagery, foreground cut-outs, large typography, masks, depth and carefully choreographed motion.
+- Keep the actual choices and fields clear, readable and easy to use.
+- Feel premium, intentional and editorial—not like an AI-generated landing page template.
+- Be designed as a self-contained experience that could later be embedded in Baribaba or reused in another product.
+
+Do not make a permanent 50/50 image-and-form split. Do not build a generic card grid followed by a generic multi-step form. Do not use a different stock illustration as the only response to every click.
+
+============================================================
+2. REFERENCE INTERPRETATION
+============================================================
+
+Uploaded reference: “Post Free Property Ads | Rent & Sell Property Online” (Magicbricks), pages 1–2.
+
+Useful elements to take from it:
+- Page 1 hero: a human cut-out holding a house outline, large headline, concise supporting points and a compact starting interaction. The subject and typography feel like parts of one composition rather than unrelated widgets.
+- Page 1 “How it works”: visual scenes explain the process instead of relying only on text.
+- The page maintains a clear property-market context and gives the user an immediate way to start.
+
+What to improve beyond the reference:
+- The reference is mostly static. Baribaba should make the visual composition evolve as the user advances.
+- Avoid keeping one form card fixed in a right-hand column throughout the experience.
+- Avoid small illustrations repeated beside each step.
+- Avoid making the page look like a marketing landing page with a form bolted onto it.
+- Let each chosen user category change the composition, visual subject, supporting copy and transition language.
+
+The reference is inspiration for layered composition and cut-out imagery—not a layout to reproduce pixel-for-pixel.
+
+============================================================
+3. CREATIVE DIRECTION: THREE JOURNEYS, ONE DESIGN SYSTEM
+============================================================
+
+Create three connected visual worlds under one Baribaba design language. They should clearly belong to the same product, but should not be identical scenes with different labels.
+
+A. BUYER / TENANT — “FIND YOUR PLACE”
+Visual mood:
+- Warm, welcoming, human, optimistic and exploratory.
+- Use a carefully art-directed Indian home interior, balcony, doorway or city-apartment scene.
+- Foreground elements may include a person entering a home, a hand holding keys, a floor-plan sheet or a doorway cut-out.
+- Use visual cues of discovery: location markers, subtle map contours, room outlines, selected property thumbnails or a route line.
+
+Composition idea:
+- A large architectural photograph or room scene becomes the background canvas.
+- A foreground cut-out (person, doorway, keys or architectural detail) overlaps the main text area.
+- Headline sits in the clean negative space of the photograph, not inside a generic white card.
+- User choices appear as compact, well-integrated controls that feel like part of the scene.
+
+Possible copy direction:
+“Let’s find a place that feels like yours.”
+Supporting line: “Tell us what you’re looking for. We’ll shape your property journey around it.”
+
+B. OWNER / LANDLORD — “BRING YOUR PROPERTY TO LIFE”
+Visual mood:
+- Confident, personal, trustworthy and grounded.
+- Use an attractive but believable Indian home exterior/interior, a balcony view, front door, keys or a property-owner portrait.
+- Foreground cut-outs can include a homeowner holding keys, a hand opening a door, a property photograph or a floor-plan layer.
+- Use subtle listing-related visual elements: image frames, property outline, locality labels or a listing preview emerging into view.
+
+Composition idea:
+- A home façade or interior fills the visual environment.
+- A person or architectural detail is cut out and layered over the image edge.
+- A large headline is visually anchored to the building/room geometry.
+- As the user progresses, the scene can reveal a property preview, media strip or listing-completion motif.
+
+Possible copy direction:
+“Your property deserves the right audience.”
+Supporting line: “Start with the basics. We’ll guide you through presenting your property.”
+
+C. BUILDER / DEVELOPER — “SHOWCASE WHAT YOU’RE BUILDING”
+Visual mood:
+- Architectural, ambitious, structured and premium.
+- Use a strong real project photograph, residential tower, building model, architectural render or blueprint-inspired detail.
+- Layer a building cut-out, elevation drawing, blueprint lines or project render over the background.
+- Avoid generic business stock photos, handshakes, random office teams or abstract AI technology visuals.
+
+Composition idea:
+- Use a full-bleed architectural scene with a strong vertical building silhouette.
+- Large typography can align with the building geometry.
+- Use fine blueprint lines, plot boundaries, elevation markers or project cards as subtle foreground layers.
+- Later steps can transform the architectural scene into a project showcase or inventory overview.
+
+Possible copy direction:
+“Give your projects a stronger presence.”
+Supporting line: “Set up your developer profile and start presenting your projects on Baribaba.”
+
+Important: these are design directions and sample copy, not mandatory final marketing text.
+
+============================================================
+4. EXPERIENCE STRUCTURE
+============================================================
+
+Design the onboarding as a sequence of visual scenes. It should remain a guided flow, but each scene must have its own composition and purpose.
+
+SCENE 0 — THE INVITATION / ENTRY
+Purpose: establish the Baribaba experience and let the user choose their starting path.
+
+Visual treatment:
+- Use a wide editorial canvas, not a split-screen template.
+- Introduce the product through a property-related image composition: an architectural background, overlapping cut-out subject and strong headline.
+- Present the three paths as three visually distinct entry points embedded within the composition. They may be large image-led panels, architectural windows, or overlapping scene fragments—not three identical small cards.
+- Make the three choices equally clear and accessible.
+- Avoid placing all three categories inside a generic row of rounded cards.
+
+Interaction:
+- Hover/focus: the chosen path gains depth; its image crop shifts slightly, foreground layer moves forward, and supporting copy becomes clearer.
+- Select: the chosen visual expands or moves into the next scene. Other paths recede gracefully.
+- The selected category remains visible as a small journey label afterwards, so the user knows which route they entered.
+
+SCENE 1 — PERSONALIZED WELCOME
+Purpose: confirm the chosen journey and explain what happens next.
+
+Visual treatment:
+- Transition into the chosen category’s visual world.
+- Bring in a large title and one concise explanation.
+- Do not immediately show a dense form.
+- Offer a clear primary action to begin and a secondary way to go back/change category.
+
+SCENE 2 — ACCOUNT ENTRY
+Purpose: let a new user create an account or an existing user sign in.
+
+Visual treatment:
+- Keep the chosen scene alive in the background. Do not replace it with a generic login page.
+- Integrate authentication controls in a floating editorial panel, a translucent surface, a cut-out overlay or a structured lower section.
+- The form surface must be readable and functional; visual drama must not reduce contrast.
+- Make “Create account” and “Sign in” visibly distinct.
+
+SCENE 3 — REFERRAL (OPTIONAL)
+Purpose: allow the user to enter a referral code without making it feel compulsory.
+
+Visual treatment:
+- A small, calm interlude within the active scene—not a full-screen interruption.
+- Use an optional “Have a referral code?” reveal or compact input.
+- “Skip for now” must be obvious.
+- Do not invent a referral code or show example values as if they were real.
+
+SCENE 4 — ROLE-SPECIFIC SETUP
+Purpose: guide the user through the relevant initial setup for their chosen category.
+
+Visual treatment:
+- The environment should evolve with each step. It can reveal a new architectural layer, move a foreground cut-out, shift the crop, or bring in a related object.
+- Do not show one fixed image while swapping form fields.
+- Keep each step focused: one main question or one coherent group of related inputs.
+- Use short, human headings and clear field labels. Do not force the user to decode decorative metaphors to understand what is being asked.
+
+Buyer / Tenant setup themes:
+- What are you looking for?
+- Where are you looking?
+- What type of property or requirement matters?
+- A final preference summary before continuing.
+
+Owner / Landlord setup themes:
+- What best describes your role?
+- What type of property are you preparing to list?
+- How should your public publisher identity appear?
+- Introduce relevant consent or contact-visibility choices clearly, without burying them inside decorative UI.
+
+Builder / Developer setup themes:
+- Introduce the organisation.
+- Identify the developer/project context.
+- Show the next setup milestone, such as verification or project creation.
+- Use architectural/project imagery rather than generic profile illustrations.
+
+These are visual step themes only. The existing Baribaba product requirements remain the source of truth for the actual fields and business rules.
+
+SCENE 5 — ARRIVAL / COMPLETION
+Purpose: make the end of onboarding feel like arriving somewhere, not simply reaching the last form field.
+
+Visual treatment:
+- Resolve the scene into a composed destination state.
+- Buyer/Tenant: a curated discovery/dashboard preview.
+- Owner/Landlord: a property/listing workspace preview.
+- Builder/Developer: a project workspace preview.
+- The preview should be illustrative of the destination, not fake live account data.
+- Use a restrained completion animation: scene settles, progress completes, and the destination action becomes prominent.
+
+============================================================
+5. HOW THE MOTION SHOULD FEEL
+============================================================
+
+Motion must communicate progress, continuity and spatial change. It should not be random decoration.
+
+A. PATH SELECTION
+- The selected category image scales and moves into the next scene.
+- Text can separate into heading and supporting copy with a deliberate stagger.
+- The selected scene becomes the new visual environment.
+- The other two paths move out of focus or out of the composition; do not merely hide them instantly.
+
+B. FORWARD PROGRESSION
+- Use directional movement: the previous scene exits toward the left/back while the next scene enters from the right/forward, or use a consistent depth/reveal metaphor.
+- Reuse one or more visual elements between scenes so the user feels continuity. Example: a doorway becomes a frame for the next step; a property image becomes a listing preview; a building outline becomes a project panel.
+- Progress indicator advances in the same motion sequence.
+- The primary action should trigger a coordinated transition, not a hard content swap.
+
+C. BACKWARD NAVIGATION
+- Reverse the same visual transition where possible.
+- Preserve entered values and the current journey context.
+- Do not punish the user with a full restart or a sudden jump to the first screen.
+
+D. FIELD INTERACTIONS
+- Keep input feedback subtle: focus ring, small label shift, selected-state fill, icon/outline response.
+- Do not animate every keystroke, label and field independently.
+- When a choice is selected, show a clear selected state and, where appropriate, a related visual response in the scene.
+
+E. AMBIENT MOTION
+- Use only a few slow background details: soft light movement, a subtle parallax shift, a blueprint line drawing, a gently moving map contour, or a small floating architectural detail.
+- Ambient movement must never compete with reading or input.
+- Avoid endless floating blobs, excessive particles, spinning objects, bouncing cards and constant motion everywhere.
+
+Suggested timing ranges (design starting points, to be tuned in prototypes):
+- Field/control feedback: 150–250 ms.
+- Small selection response: 200–350 ms.
+- Scene transition: 500–800 ms.
+- Large image/cut-out reveal: 600–1000 ms.
+- Ambient loops: slow and unobtrusive; no loop is required for every scene.
+
+Use easing that feels composed and physical. Avoid linear motion for major transitions, overshoot/bounce presets, and identical timing for every element.
+
+============================================================
+6. COMPOSITION RULES — HOW TO AVOID THE GENERIC TWO-COLUMN RESULT
+============================================================
+
+Do:
+- Let photography or architectural imagery occupy the canvas and shape the composition.
+- Place people, keys, doorways, buildings or architectural elements as foreground cut-outs that overlap the image and surrounding layout.
+- Use masks, clipping, image crops and controlled negative space to create visual hierarchy.
+- Let headings sit in the composition—sometimes over a darkened image area, sometimes in clean negative space, sometimes aligned to architectural edges.
+- Allow content surfaces to vary: a floating panel, a bottom control tray, a narrow translucent strip, a full-width question band, or a compact inset panel.
+- Change the composition between scenes. A scene may be full-bleed, offset, layered, asymmetrical, or framed by an architectural shape.
+- Use large, deliberate typography and concise copy.
+- Use image depth: background, main photographic subject, foreground cut-out, and one restrained graphic layer.
+
+Do not:
+- Use the same left-image/right-form layout on every step.
+- Keep a static image panel and swap only its contents.
+- Put every step in the same white rounded rectangle.
+- Build three identical category cards with different stock images and call that personalization.
+- Use random abstract gradients as a substitute for art direction.
+- Add decorative blobs, excessive glassmorphism, heavy drop shadows or gratuitous 3D effects.
+- Let the visual cover fields, labels, buttons or progress information.
+
+A useful test: pause the experience on each step and view it as a static screenshot. Each scene should still look intentionally composed, not like the same template with a different photograph.
+
+============================================================
+7. IMAGE ART DIRECTION
+============================================================
+
+Images are a core part of the interface. Commission, source or generate a coherent asset set—not a random collection of unrelated images.
+
+Asset requirements:
+- Use believable Indian residential architecture and interiors appropriate to the Baribaba market.
+- Use consistent colour grading, lighting, lens perspective and photographic style across all three journeys.
+- Prepare background photographs with deliberate negative space for text and controls.
+- Prepare foreground cut-outs separately where useful (transparent PNG/WebP or another suitable alpha asset).
+- Use real architectural details and realistic proportions. Do not use distorted rooms, impossible windows, warped buildings, fake text on signs or nonsensical floor plans.
+- Avoid stock-photo clichés: staged handshakes, generic people pointing at floating UI, fake teams celebrating, random 3D characters or unrelated laptop mockups.
+- Do not bake headings, buttons, fake UI or logos into the image files. All interface text must remain real selectable text.
+- Keep the same visual treatment across hero scenes, transition layers and destination previews.
+
+Prepare at minimum:
+1. One shared Baribaba introductory hero image composition.
+2. One primary background image for each of the three paths.
+3. Two to four foreground cut-outs per path.
+4. One or two supporting visual layers per path for later transitions.
+5. One destination-preview composition per path.
+
+Do not use one hero image as the only visual asset for an entire journey.
+
+============================================================
+8. PROGRESS AND NAVIGATION DESIGN
+============================================================
+
+The progress system should reinforce a journey, not look like a default numbered form wizard.
+
+Recommended approach:
+- Show the chosen route (Buyer/Tenant, Owner/Landlord or Builder/Developer) as a persistent, quiet label.
+- Show progress as a thin journey line, chapter markers or a small sequence of named stages.
+- Animate progress as part of the scene transition.
+- Keep Back, Continue and Exit/Save-for-later controls in predictable positions.
+- Keep the primary action visually dominant but not oversized.
+- Show a clear “Change journey” option early in the process; confirm before abandoning entered information if necessary.
+- Avoid numbering every small sub-question as a major step.
+
+Do not use scroll position as the only way to advance. The main onboarding should be controlled by explicit user actions. Scroll-based storytelling may be used for an optional introduction, but essential onboarding must not require scroll-jacking or a forced horizontal scroll.
+
+============================================================
+9. RESPONSIVE ART DIRECTION
+============================================================
+
+Desktop:
+- Use the full viewport as a visual stage.
+- Allow overlapping foreground/background layers and generous negative space.
+- The controls may move between lower-centre, floating inset and side-anchored positions depending on the scene.
+- Do not force a fixed 50/50 grid.
+
+Tablet:
+- Reduce the number of overlapping layers while preserving the visual concept.
+- Keep the main subject and primary action visible together.
+
+Mobile:
+- Recompose each scene vertically; do not simply shrink the desktop two-column layout.
+- Use a strong top or full-bleed image region with the foreground cut-out partially overlapping the content area.
+- Keep the question and action visible without requiring the user to scroll past a huge decorative image.
+- Make touch targets comfortable and controls easy to reach.
+- Reduce parallax distance, motion complexity and large-scale transitions.
+- Keep Back and Continue consistently accessible.
+
+Every scene needs a designed mobile composition, not just a responsive fallback.
+
+============================================================
+10. MOTION / UI TECHNOLOGY DIRECTION
+============================================================
+
+Choose one primary motion system. Do not stack animation libraries just to make the page feel more animated.
+
+Recommended primary option for a React / Next.js implementation:
+- Motion for React (formerly Framer Motion) for scene transitions, presence/exit states, shared layout elements and smooth changes in composition.
+- Use shared layout transitions where a selected image, doorway, building outline or other visual element should visibly continue into the next scene.
+- Use CSS transforms, opacity and clip-path for simple image reveals and layered movement where appropriate.
+
+Optional advanced option:
+- GSAP with ScrollTrigger only for a deliberately designed scroll-led introduction or a complex pinned visual sequence.
+- Do not use ScrollTrigger for every onboarding step. The main flow should respond to explicit button/choice actions.
+- If GSAP is introduced, give it a specific responsibility and avoid having it fight with the primary React animation system.
+
+Use CSS for:
+- Hover/focus feedback.
+- Simple ambient effects.
+- Responsive clipping/masking.
+- Reduced-motion fallbacks.
+
+Use Lottie or Rive only when a specific custom illustration or interactive visual needs it. Do not add them by default.
+
+Reference documentation:
+- Motion layout and shared-element transitions: https://motion.dev/docs/react-layout-animations
+- GSAP ScrollTrigger: https://gsap.com/docs/v3/Plugins/ScrollTrigger/
+- GSAP responsive/reduced-motion handling: https://gsap.com/docs/v3/GSAP/gsap.matchMedia/
+
+============================================================
+11. ACCESSIBILITY, PERFORMANCE AND CONTROL
+============================================================
+
+- Respect the operating system’s reduced-motion preference. In reduced-motion mode, replace large transitions with short fades or immediate state changes while preserving all information and controls.
+- Never make meaning, progress or access to a field dependent on animation.
+- Keep text contrast strong over photography. Use local image scrims or solid surfaces only where needed for legibility.
+- Ensure keyboard users can select categories, move between steps, use controls and understand the selected state.
+- Keep focus visible and move focus sensibly when a new scene becomes active.
+- Do not animate layout in a way that moves a focused control unexpectedly.
+- Optimise large images and load only the assets needed for the current and next scene.
+- Use transform and opacity for most motion; avoid continuously animating expensive layout properties.
+- Avoid heavy video backgrounds unless there is a strong design reason and a static fallback is available.
+- Test the experience on mid-range Android devices and slower connections, not only a high-end desktop.
+
+============================================================
+12. REUSABLE DESIGN MODULE — KEEP IT INDEPENDENT
+============================================================
+
+Treat this as a standalone onboarding experience, not a redesign of the entire Baribaba website.
+
+Design boundary:
+- One self-contained onboarding module with its own scene compositions, transitions and responsive behaviour.
+- It should be possible to mount it inside Baribaba now and reuse the visual system elsewhere later.
+- Keep the visual content configurable: journey title, supporting copy, background asset, cut-out assets, questions, options, step labels and completion preview.
+- Keep the category-specific journey structure separate from the shared scene shell.
+- Keep the visual system independent of unrelated website navigation, dashboards, account settings or property-listing pages.
+- Use the existing Baribaba brand identity and design tokens where they exist; do not invent a new brand or redesign the wider site.
+
+This document is intentionally about the visual experience and interaction presentation. It is not a backend architecture, security specification, authentication implementation plan or database redesign.
+
+============================================================
+13. PROTOTYPING PLAN
+============================================================
+
+PHASE 1 — ART DIRECTION BEFORE CODE
+- Create a moodboard for the three journeys.
+- Choose the image treatment, typography scale, colour balance, cut-out style, masking language and scene transitions.
+- Produce one polished static hero composition for each category.
+- Review the three compositions together to ensure they feel like one product, not three unrelated microsites.
+
+PHASE 2 — BUILD THE THREE-PATH ENTRY
+- Implement the invitation scene with all three category choices.
+- Prototype hover/focus, selection and the transition into the chosen visual world.
+- Do not build the full form yet.
+- Review whether the selection feels like entering a journey rather than clicking a card.
+
+PHASE 3 — BUILD ONE COMPLETE JOURNEY
+- Choose one category and design its complete visual progression from welcome through setup to completion.
+- Prototype forward, back, selected, loading, validation and completion visual states.
+- Validate that each scene has its own composition and that motion connects the scenes.
+- Do not duplicate the same visual layout for the other two paths yet.
+
+PHASE 4 — CREATE THE OTHER TWO WORLDS
+- Reuse the shared interaction grammar and design system.
+- Create distinct compositions, imagery and motion motifs for the remaining categories.
+- Keep navigation, progress and control behaviour consistent across all paths.
+
+PHASE 5 — RESPONSIVE AND MOTION REFINEMENT
+- Design mobile scenes intentionally.
+- Tune timings and easing on real devices.
+- Add reduced-motion states and keyboard interaction.
+- Remove any motion that feels decorative, slow or distracting.
+
+PHASE 6 — FINAL DESIGN REVIEW
+- Review every scene as a still screenshot and as a moving sequence.
+- Test category changes, forward/back navigation and repeated visits.
+- Check that text and controls remain readable over every image crop.
+- Confirm the final experience feels premium with animation disabled as well as enabled.
+
+============================================================
+14. ACCEPTANCE CRITERIA
+============================================================
+
+The design is not ready unless all of the following are true:
+
+[ ] The first screen immediately presents Buyer/Tenant, Owner/Landlord and Builder/Developer as three clear journeys.
+[ ] Selecting a category causes a coordinated visual transition—not merely a different image appearing beside a form.
+[ ] Each category has its own visual world, imagery and composition.
+[ ] The experience does not use a permanent two-column image/form template.
+[ ] At least some visual elements persist and transform between scenes, creating continuity.
+[ ] Different steps use different compositions where appropriate; not every step is the same card with new text.
+[ ] The imagery is believable, art-directed and relevant to Indian residential property.
+[ ] Text and controls remain readable, accessible and usable throughout the animations.
+[ ] Back navigation feels like reversing the journey and preserves the experience context.
+[ ] The end of each path feels like arriving at a destination.
+[ ] Mobile is intentionally composed rather than a compressed desktop layout.
+[ ] Reduced-motion mode remains complete and understandable.
+[ ] The onboarding module can be integrated independently without redesigning the rest of Baribaba.
+
+============================================================
+15. FINAL CREATIVE INSTRUCTION
+============================================================
+
+Do not interpret this brief as “make the form more animated.”
+
+Design a premium, image-led, editorial onboarding journey in which the user moves through three distinct property-related worlds. Use full-canvas photography, architectural compositions, foreground cut-outs, negative space, expressive typography and purposeful transitions. The visual scene must evolve with the user’s decisions and make each step feel like forward movement.
+
+The final result should feel closer to an interactive property-brand experience than a conventional signup wizard. It must still be clear, calm, fast and usable. Visual sophistication comes from composition, asset quality and choreography—not from adding more effects.
+
+END OF DESIGN PLAN
+
+============================================================
+REFERENCE NOTES
+============================================================
+
+1. Uploaded user reference: “Post Free Property Ads | Rent & Sell Property Online”, Magicbricks, pages 1–2. Page 1 contains the hero cut-out composition and “How it works” visual sequence; page 2 continues the supporting content and repeats the starting panel.
+
+2. Google Design — Airbnb invites you in. Useful research on conversational motion, parent-to-child transitions and shared imagery transitions:
+https://design.google/library/airbnb-invites-you-in
+
+3. Motion for React — Layout animation. Useful for shared elements that move between different UI states:
+https://motion.dev/docs/react-layout-animations
+
+4. GSAP — ScrollTrigger. Useful for optional pinned or scroll-linked storytelling, not required for the core step-by-step flow:
+https://gsap.com/docs/v3/Plugins/ScrollTrigger/
+
+5. GSAP — matchMedia. Useful for responsive animation setup and separate reduced-motion behaviour:
+https://gsap.com/docs/v3/GSAP/gsap.matchMedia/
+
+6. Framer — Motion skill. Practical guidance to keep effects restrained, grouped, responsive and compatible with reduced motion:
+https://www.framer.com/skills/motion

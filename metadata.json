@@ -1,0 +1,6 @@
+{
+  "name": "Baribaba Onboarding",
+  "description": "Immersive scene-based onboarding UI template for Baribaba's proptech marketplace across Buyer/Tenant, Owner/Landlord, and Builder/Developer journeys.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
